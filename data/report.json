@@ -1,36 +1,36 @@
 {
   "title": "Liga-Ticker",
-  "date": "2026-11-22",
+  "date": "2026-12-05",
   "sections": [
     {
+      "emoji": "🔔",
+      "heading": "Die Liga ist zurück",
+      "body": "**Dreizehn Tage** lag der Spielbetrieb still — die längste Pause der Saison. Zum Wiederauftakt schlug J den Sohn T, der mit seinem eigenen Wasser antrat. Damit sind **106 Partien** seit dem 20. September gespielt."
+    },
+    {
       "emoji": "🔥",
-      "heading": "T und Feuer: zehn Versuche, null Siege",
-      "body": "Mit der heutigen Niederlage steht T mit **Feuer bei 0:10** — zehn Partien, kein einziger Sieg. Es ist die einzige Spieler-Deck-Kombination der Liga mit zweistelliger Partienzahl und blanker Null. Zum Vergleich mit demselben Deck: **J 29:5**, **M 7:1**. Lieber T: Finger weg von diesem Stapel."
+      "heading": "30 Siege mit einem einzigen Deck",
+      "body": "Mit **Feuer** steht J jetzt bei **30:5** — dreißig Siege mit nur einem Stapel, mehr als **die Hälfte** seiner gesamten Liga-Erfolge. Und das mit einem Deck, das in der Wertung nur auf Platz 4 steht. Zur Erinnerung, dieselben Karten in anderen Händen: **M 7:1**, **T 0:10**."
     },
     {
       "emoji": "💧",
-      "heading": "J bleibt mit Wasser makellos: 4:0",
-      "body": "Schon wieder gewann J mit T's geliehenem **Wasser**, diesmal gegen T, der J's Feuer hielt — ein kompletter Tausch. Das Deck steht bei **5:2**, davon **J 4:0** und der Erbauer **T 1:2**. Dasselbe Bild wie bei Finsternis, wo J **7:2** steht und die Besitzerin **0:4**."
-    },
-    {
-      "emoji": "⚡",
-      "heading": "M gewinnt mit dem eigenen Psycho und baut auf 12:1 aus",
-      "body": "Gegen C reichte M das selbstgebaute **Psycho**, mit dem er inzwischen bei **6:3** steht. Bilanz **24:14**, Wertung **1112**, und im direkten Duell mit C sind es jetzt **12:1** — nach J gegen C die einseitigste Paarung der Liga. Mit 7 Jahren."
-    },
-    {
-      "emoji": "🏆",
-      "heading": "J bei 57 Siegen",
-      "body": "**57:14** und **1275 Punkte**, **163** vor Platz 2, zwei Siege in Folge. Die Liga-Konstante hält: *alle vierzehn* Niederlagen stammen von den eigenen Kindern — in **71 Partien** hat kein erwachsener Gegner je gegen ihn gewonnen."
+      "heading": "Wasser: der Fluch des Erbauers hält an",
+      "body": "T hat das Deck gebaut und kommt damit auf **1:3**. J, der es sich nur ausleiht, steht bei **4:0**. Die Gesamtbilanz von **5:3** verdeckt also zwei sehr verschiedene Geschichten — genau wie bei Finsternis, wo J **7:2** steht und die Besitzerin **0:4**."
     },
     {
       "emoji": "🥊",
-      "heading": "T: dritte Niederlage, aber die Marke steht",
-      "body": "Wertung **866** nach dem nächsten Rückschlag. Unverändert gilt: **10 Siege gegen J** — mehr als doppelt so viele wie M (4) und C (0) zusammen. Und mit **64 Partien** hat T deutlich öfter gespielt als M (38) oder C (37). Wer am häufigsten gegen den Besten antritt, sammelt eben auch die meisten Niederlagen. Mit 5 Jahren."
+      "heading": "Kampf holt sich Platz 1 zurück",
+      "body": "Nach Wassers Höhenflug auf 1441 Punkte ist die Spitze wieder vergeben: **Kampf** (1096) liegt jetzt hauchdünn vor **Wasser** (1091). Dahinter **Psycho** (989), **Feuer** (945), **Elektro** (942) und **Finsternis** (937) — die letzten vier innerhalb von **52 Punkten**."
     },
     {
-      "emoji": "📊",
-      "heading": "Deck-News: hinten herrscht Gleichstand",
-      "body": "**Wasser** (1122) führt knapp vor **Kampf** (1090), dahinter **Psycho** (982). Und dann wird es absurd eng: **Finsternis** (938), **Elektro** (935) und **Feuer** (933) liegen innerhalb von **fünf Punkten**. Drei Decks, praktisch nicht zu unterscheiden."
+      "emoji": "💪",
+      "heading": "T braucht einen Neustart",
+      "body": "Vierte Niederlage in Folge, Wertung **865**. Dabei bleibt festzuhalten: Beide Decks an der Spitze der Wertung, **Kampf** und **Wasser**, hat T gebaut. Und seine **10 Siege gegen J** sind weiterhin mehr als doppelt so viele wie M (4) und C (0) zusammen. Mit **65 Partien** stellt sich niemand öfter. Mit 5 Jahren."
+    },
+    {
+      "emoji": "🏆",
+      "heading": "J bei 58 Siegen und drei in Folge",
+      "body": "**58:14** und **1279 Punkte**, **168** vor Platz 2. Die Konstante dieser Liga überdauert auch die Winterpause: *alle vierzehn* Niederlagen stammen von den eigenen Kindern — in **72 Partien** hat kein erwachsener Gegner je gegen ihn gewonnen."
     }
   ]
 }

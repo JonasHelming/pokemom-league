@@ -103,5 +103,6 @@
   { "player1": "C", "deck1": "fighting-3", "player2": "T", "deck2": "water", "winner": "C", "date": "2026-11-19" },
   { "player1": "J", "deck1": "darkness-3", "player2": "T", "deck2": "water", "winner": "J", "date": "2026-11-20" },
   { "player1": "J", "deck1": "water", "player2": "T", "deck2": "fire-2", "winner": "J", "date": "2026-11-22" },
-  { "player1": "M", "deck1": "psychic", "player2": "C", "deck2": "fighting-3", "winner": "M", "date": "2026-11-22" }
+  { "player1": "M", "deck1": "psychic", "player2": "C", "deck2": "fighting-3", "winner": "M", "date": "2026-11-22" },
+  { "player1": "J", "deck1": "fire-2", "player2": "T", "deck2": "water", "winner": "J", "date": "2026-12-05" }
 ]
