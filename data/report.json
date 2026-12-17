@@ -1,36 +1,36 @@
 {
   "title": "Liga-Ticker",
-  "date": "2026-12-05",
+  "date": "2026-12-17",
   "sections": [
     {
-      "emoji": "🔔",
-      "heading": "Die Liga ist zurück",
-      "body": "**Dreizehn Tage** lag der Spielbetrieb still — die längste Pause der Saison. Zum Wiederauftakt schlug J den Sohn T, der mit seinem eigenen Wasser antrat. Damit sind **106 Partien** seit dem 20. September gespielt."
-    },
-    {
-      "emoji": "🔥",
-      "heading": "30 Siege mit einem einzigen Deck",
-      "body": "Mit **Feuer** steht J jetzt bei **30:5** — dreißig Siege mit nur einem Stapel, mehr als **die Hälfte** seiner gesamten Liga-Erfolge. Und das mit einem Deck, das in der Wertung nur auf Platz 4 steht. Zur Erinnerung, dieselben Karten in anderen Händen: **M 7:1**, **T 0:10**."
+      "emoji": "5️⃣",
+      "heading": "Einer fehlt bis zum 60. Sieg",
+      "body": "Nach zwölf Tagen Pause ging es weiter wie zuvor: J schlug T und steht bei **59:14** — der nächste Erfolg wäre der sechzigste. Dazu **vier Siege in Folge** und **1280 Punkte**. Die Konstante der Liga überdauert auch die Dezemberpause: *alle vierzehn* Niederlagen stammen von den eigenen Kindern."
     },
     {
       "emoji": "💧",
-      "heading": "Wasser: der Fluch des Erbauers hält an",
-      "body": "T hat das Deck gebaut und kommt damit auf **1:3**. J, der es sich nur ausleiht, steht bei **4:0**. Die Gesamtbilanz von **5:3** verdeckt also zwei sehr verschiedene Geschichten — genau wie bei Finsternis, wo J **7:2** steht und die Besitzerin **0:4**."
+      "heading": "J mit Wasser: fünf Partien, fünf Siege",
+      "body": "Mit T's geliehenem **Wasser** ist J weiterhin **makellos** — **5:0**. Der Erbauer selbst kommt damit auf **1:3**. Die Gesamtbilanz des Decks von **6:3** besteht also fast ausschließlich aus Siegen eines Mannes, dem es gar nicht gehört."
     },
     {
-      "emoji": "🥊",
-      "heading": "Kampf holt sich Platz 1 zurück",
-      "body": "Nach Wassers Höhenflug auf 1441 Punkte ist die Spitze wieder vergeben: **Kampf** (1096) liegt jetzt hauchdünn vor **Wasser** (1091). Dahinter **Psycho** (989), **Feuer** (945), **Elektro** (942) und **Finsternis** (937) — die letzten vier innerhalb von **52 Punkten**."
+      "emoji": "🎯",
+      "heading": "Ein Punkt an der Deckspitze — und beide gehören T",
+      "body": "So eng war es noch nie: **Wasser** (1097) führt vor **Kampf** (1096). **Ein einziger Punkt**. Und die schönste Fußnote dazu: Beide Decks hat **T** gebaut. Der Spieler auf Platz 3 der Tabelle stellt die beiden besten Decks der Liga."
+    },
+    {
+      "emoji": "🔌",
+      "heading": "Elektro findet weiter nicht statt",
+      "body": "Die dritte Version steht nach sechs Einsätzen bei **1:5** und mit **936 Punkten** am Tabellenende. Weder T (1:3) noch der Besitzer M (0:2) kommen damit zurecht. Die Vorgängerversion stand zu ihren besten Zeiten bei über **1200**."
     },
     {
       "emoji": "💪",
-      "heading": "T braucht einen Neustart",
-      "body": "Vierte Niederlage in Folge, Wertung **865**. Dabei bleibt festzuhalten: Beide Decks an der Spitze der Wertung, **Kampf** und **Wasser**, hat T gebaut. Und seine **10 Siege gegen J** sind weiterhin mehr als doppelt so viele wie M (4) und C (0) zusammen. Mit **65 Partien** stellt sich niemand öfter. Mit 5 Jahren."
+      "heading": "T: fünf Niederlagen, zwei Spitzendecks",
+      "body": "Die Serie wächst auf fünf, die Wertung sinkt auf **864**. Dagegen steht, was ihm niemand nimmt: die **beiden bestbewerteten Decks der Liga** sind sein Werk, und die **10 Siege gegen J** sind mehr als doppelt so viele wie M (4) und C (0) zusammen. Mit **66 Partien** hat er fast doppelt so oft gespielt wie M (38). Mit 5 Jahren."
     },
     {
-      "emoji": "🏆",
-      "heading": "J bei 58 Siegen und drei in Folge",
-      "body": "**58:14** und **1279 Punkte**, **168** vor Platz 2. Die Konstante dieser Liga überdauert auch die Winterpause: *alle vierzehn* Niederlagen stammen von den eigenen Kindern — in **72 Partien** hat kein erwachsener Gegner je gegen ihn gewonnen."
+      "emoji": "📊",
+      "heading": "Dahinter ist alles gleich",
+      "body": "**Psycho** (990), **Feuer** (944), **Finsternis** (937) und **Elektro** (936) liegen innerhalb von **54 Punkten** — und die letzten drei davon innerhalb von **acht**. Nach 107 Partien hat sich das Kartenmaterial dieser Liga weitgehend ausgeglichen. Den Unterschied macht, wer es in der Hand hält."
     }
   ]
 }
